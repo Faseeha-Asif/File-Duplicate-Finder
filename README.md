@@ -65,18 +65,6 @@ Enter the directory path when prompted.
 5. Files with matching sizes are compared byte by byte to verify whether their contents are identical.
 6. Identical files are grouped together and displayed in the terminal.
 
-## Limitations
-
-- The application scans only the specified directory and does not recursively scan subdirectories.
-- Symbolic links and directories are not included as regular files.
-- The application identifies duplicates but does not automatically delete or modify files.
-
-## Future Improvements
-
-- Add recursive directory scanning.
-- Implement hash-based comparison to improve performance when handling large files.
-- Provide an option to export duplicate reports to a text file.
-- Add an option to select and remove duplicate files.
 
 ## Author
 
